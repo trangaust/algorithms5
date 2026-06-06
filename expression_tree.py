@@ -37,13 +37,14 @@ def evaluate(root):
         return None
 
 def main():
-    expression = input().strip()
-    if not expression:
-        return
-    tokens = expression.split()
-    root = build_expression_tree(tokens)
-    result = evaluate(root)
-    print(f"Значение выражения: {result}")
+    while True:
+        expression = input().strip()
+        if not expression:
+            break
+        tokens = expression.split()
+        root = build_expression_tree(tokens)
+        result = evaluate(root)
+        print(f"Значение выражения: {result}")
 
 if __name__ == '__main__':
     main()
